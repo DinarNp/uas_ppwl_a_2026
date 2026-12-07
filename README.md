@@ -326,7 +326,10 @@ isi folder `public`.
 
 ## 7. Pengumpulan & Penilaian
 
-Isi form pengumpulan: **[LINK FORM PENGUMPULAN]** dengan:
+Isi lembar pengumpulan berikut (tautan yang sama juga tersedia di LMS):
+https://docs.google.com/spreadsheets/d/1A5ZLZ-ySp79uxGU0HeQe8Yn5rOlwbfutKRQQg39zQAA/edit?gid=0#gid=0
+
+Data yang diisi:
 1. Link repo GitHub privat Anda (pastikan dosen sudah di-invite)
 2. URL hasil deploy
 
